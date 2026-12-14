@@ -9,8 +9,8 @@ Full-stack & AI engineer in **Passau, Germany**. M.Sc. Computer Science (Univers
 #### 🛠 What I work with
 
 - **Frontend:** TypeScript, React, Next.js, Vue 3
-- **Backend:** Node.js / NestJS, Python / FastAPI, PHP / Symfony, GraphQL, REST
-- **Data:** PostgreSQL + pgvector, Supabase, MongoDB, NATS JetStream
+- **Backend:** Node.js / NestJS, Python / FastAPI, Go, PHP / Symfony, GraphQL, REST
+- **Data:** PostgreSQL + pgvector, Supabase, Redis, MongoDB, Kafka, NATS JetStream
 - **AI:** RAG, LangGraph agents, guardrails, Langfuse tracing, RAGAS evaluation, CrewAI, Ollama
 - **Delivery:** Docker, GitHub Actions, Vercel, Jest / Vitest / PHPUnit, Grafana / Prometheus
 
@@ -25,6 +25,8 @@ Full-stack & AI engineer in **Passau, Germany**. M.Sc. Computer Science (Univers
 **[shopping-cart-ts](https://github.com/nauman-ahmed/shopping-cart-ts)**: full-stack shop (React + NestJS + PostgreSQL) with strict DDD, rotating JWT refresh tokens, race-free login rate limiting, OpenAPI docs and 125 API tests.
 
 <a href="https://github.com/nauman-ahmed/shopping-cart-ts"><img src="https://raw.githubusercontent.com/nauman-ahmed/shopping-cart-ts/main/docs/demo.gif" width="600" alt="shopping-cart-ts demo"></a>
+
+**[bid-engine](https://github.com/nauman-ahmed/bid-engine)**: real-time bidding service in Go: OpenRTB-style bid endpoint with 50 ms deadlines, atomic Redis budgets, Kafka events with an idempotent consumer, Prometheus/Grafana, measured at 1,000 req/s.
 
 **[shopping-cart-php](https://github.com/nauman-ahmed/shopping-cart-php)**: the same API refactored in five tagged stages, from one messy PHP file to strict DDD on Symfony 8.1 (129 tests).
 
