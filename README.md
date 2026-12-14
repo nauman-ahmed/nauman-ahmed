@@ -20,7 +20,9 @@ Full-stack & AI engineer in **Passau, Germany**. M.Sc. Computer Science (Univers
 
 **[KnowledgeFlow](https://github.com/nauman-ahmed/KnowledgeFlow)**: AI knowledge assistant with RAG over PostgreSQL/pgvector, LangGraph agents, guardrails, Langfuse tracing and RAGAS evaluation (Next.js + FastAPI). · [Live demo](https://knowledge-flow-nine.vercel.app)
 
-**[LeadFlow AI](https://github.com/nauman-ahmed/LeadFlow-AI)**: lead-qualification chat widget that answers from a company's knowledge base with sources and books real meetings (Next.js, Supabase/pgvector, Cal.com, n8n). · [Live demo](https://leadflow-ai-nine-amber.vercel.app)
+<a href="https://github.com/nauman-ahmed/KnowledgeFlow"><img src="https://raw.githubusercontent.com/nauman-ahmed/KnowledgeFlow/main/portfolio/KnowledgeFlow-demo-2026-12-14.gif" width="600" alt="KnowledgeFlow demo: cited answer, follow-up, out-of-scope question and a blocked prompt injection"></a>
+
+**[LeadFlow AI](https://github.com/nauman-ahmed/LeadFlow-AI)**: lead-qualification chat widget that answers from a company's knowledge base with sources and books real meetings (Next.js, Supabase/pgvector, Cal.com, n8n), with an audit trail for CRM sync events and replay of failed ones, unit tests and CI. · [Live demo](https://leadflow-ai-nine-amber.vercel.app) · [Audit trail video](https://github.com/nauman-ahmed/LeadFlow-AI/blob/master/demo/leadflow-audit-trail-demo.mp4)
 
 **[shopping-cart-ts](https://github.com/nauman-ahmed/shopping-cart-ts)**: full-stack shop (React + NestJS + PostgreSQL) with strict DDD, rotating JWT refresh tokens, race-free login rate limiting, OpenAPI docs and 125 API tests.
 
