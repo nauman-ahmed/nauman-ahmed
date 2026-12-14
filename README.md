@@ -1,16 +1,45 @@
-## Hi there 👋
+### Hi, I'm Nauman 👋
 
-<!--
-**nauman-ahmed/nauman-ahmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack & AI engineer in **Passau, Germany**. M.Sc. Computer Science (University of Passau, 2026), 2 years of professional full-stack development, and a focus on LLM/RAG applications that are tested and deployed rather than left as demos.
 
-Here are some ideas to get you started:
+**Open to full-stack, backend and applied AI roles across Germany.** English C1, German A2 (actively learning).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### 🛠 What I work with
+
+- **Frontend:** TypeScript, React, Next.js, Vue 3
+- **Backend:** Node.js / NestJS, Python / FastAPI, PHP / Symfony, GraphQL, REST
+- **Data:** PostgreSQL + pgvector, Supabase, MongoDB, NATS JetStream
+- **AI:** RAG, LangGraph agents, guardrails, Langfuse tracing, RAGAS evaluation, CrewAI, Ollama
+- **Delivery:** Docker, GitHub Actions, Vercel, Jest / Vitest / PHPUnit, Grafana / Prometheus
+
+---
+
+#### ⭐ Featured projects
+
+**[KnowledgeFlow](https://github.com/nauman-ahmed/KnowledgeFlow)**: AI knowledge assistant with RAG over PostgreSQL/pgvector, LangGraph agents, guardrails, Langfuse tracing and RAGAS evaluation (Next.js + FastAPI). · [Live demo](https://knowledge-flow-nine.vercel.app)
+
+**[LeadFlow AI](https://github.com/nauman-ahmed/LeadFlow-AI)**: lead-qualification chat widget that answers from a company's knowledge base with sources and books real meetings (Next.js, Supabase/pgvector, Cal.com, n8n). · [Live demo](https://leadflow-ai-nine-amber.vercel.app)
+
+**[shopping-cart-ts](https://github.com/nauman-ahmed/shopping-cart-ts)**: full-stack shop (React + NestJS + PostgreSQL) with strict DDD, rotating JWT refresh tokens, race-free login rate limiting, OpenAPI docs and 125 API tests.
+
+<a href="https://github.com/nauman-ahmed/shopping-cart-ts"><img src="https://raw.githubusercontent.com/nauman-ahmed/shopping-cart-ts/main/docs/demo.gif" width="600" alt="shopping-cart-ts demo"></a>
+
+**[shopping-cart-php](https://github.com/nauman-ahmed/shopping-cart-php)**: the same API refactored in five tagged stages, from one messy PHP file to strict DDD on Symfony 8.1 (129 tests).
+
+**[werkstatt-planner](https://github.com/nauman-ahmed/werkstatt-planner)**: event-sourced workshop booking app with Vue 3, GraphQL, NATS JetStream (CQRS) and Grafana/Loki/Tempo observability.
+
+**[lendloop](https://github.com/nauman-ahmed/lendloop)**: neighbourhood tool-lending board with Next.js 15, Clerk, Convex and n8n automations.
+
+---
+
+#### 📄 Publication
+
+Co-author, *An Efficient Image Processing Technique to Measure and Align Vehicle Wheel Cylinder with Cloud Management System*, KIET Journal of Computing & Information Sciences, 5(1), 2022. [Read the article](https://kjcisjournal.kiet.edu.pk/index.php/kjcis/article/view/90)
+
+---
+
+#### 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/nauman-ahmed-b190b219a/) · [Portfolio](https://portfolio-website-nauman.vercel.app/) · naumanahmed449@gmail.com
