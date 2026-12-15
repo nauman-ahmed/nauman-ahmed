@@ -24,6 +24,8 @@ Full-stack & AI engineer in **Passau, Germany**. M.Sc. Computer Science (Univers
 
 **[LeadFlow AI](https://github.com/nauman-ahmed/LeadFlow-AI)**: lead-qualification chat widget that answers from a company's knowledge base with sources and books real meetings (Next.js, Supabase/pgvector, Cal.com, n8n), with an audit trail for CRM sync events and replay of failed ones, unit tests and CI. · [Live demo](https://leadflow-ai-nine-amber.vercel.app) · [Audit trail video](https://github.com/nauman-ahmed/LeadFlow-AI/blob/master/demo/leadflow-audit-trail-demo.mp4)
 
+<a href="https://github.com/nauman-ahmed/LeadFlow-AI"><img src="https://raw.githubusercontent.com/nauman-ahmed/LeadFlow-AI/master/demo/leadflow-chat-demo.gif" width="600" alt="LeadFlow chat demo: cited answers from the knowledge base, a clear no to out-of-scope work, French, and the scored lead in the admin"></a>
+
 **[shopping-cart-ts](https://github.com/nauman-ahmed/shopping-cart-ts)**: full-stack shop (React + NestJS + PostgreSQL) with strict DDD, rotating JWT refresh tokens, race-free login rate limiting, OpenAPI docs and 125 API tests.
 
 <a href="https://github.com/nauman-ahmed/shopping-cart-ts"><img src="https://raw.githubusercontent.com/nauman-ahmed/shopping-cart-ts/main/docs/demo.gif" width="600" alt="shopping-cart-ts demo"></a>
