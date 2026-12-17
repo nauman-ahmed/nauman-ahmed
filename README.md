@@ -11,14 +11,14 @@ Full-stack & AI engineer in **Passau, Germany**. M.Sc. Computer Science (Univers
 - **Frontend:** TypeScript, React, Next.js, Vue 3
 - **Backend:** Node.js / NestJS, Python / FastAPI, Go, PHP / Symfony, GraphQL, REST
 - **Data:** PostgreSQL + pgvector, Supabase, Redis, MongoDB, Kafka, NATS JetStream
-- **AI:** RAG, LangGraph agents, guardrails, Langfuse tracing, RAGAS evaluation, CrewAI, Ollama
+- **AI:** RAG, LangGraph agents, guardrails, Langfuse tracing, evaluation, MCP, CrewAI, Ollama
 - **Delivery:** Docker, GitHub Actions, Vercel, Jest / Vitest / PHPUnit, Grafana / Prometheus
 
 ---
 
 #### ⭐ Featured projects
 
-**[KnowledgeFlow](https://github.com/nauman-ahmed/KnowledgeFlow)**: AI knowledge assistant with RAG over PostgreSQL/pgvector, LangGraph agents, guardrails, Langfuse tracing and RAGAS evaluation (Next.js + FastAPI). · [Live demo](https://knowledge-flow-nine.vercel.app)
+**[KnowledgeFlow](https://github.com/nauman-ahmed/KnowledgeFlow)**: AI knowledge assistant with RAG over PostgreSQL/pgvector, a LangGraph agent, guardrails, Langfuse tracing, a 40-question test set and a local MCP server (Next.js + FastAPI). · [Live demo](https://knowledge-flow-nine.vercel.app) · [MCP demo (68 s)](https://portfolio-website-nauman.vercel.app/videos/knowledgeFlow-mcp.mp4)
 
 <a href="https://github.com/nauman-ahmed/KnowledgeFlow"><img src="https://raw.githubusercontent.com/nauman-ahmed/KnowledgeFlow/main/portfolio/KnowledgeFlow-demo-2026-12-14.gif" width="600" alt="KnowledgeFlow demo: cited answer, follow-up, out-of-scope question and a blocked prompt injection"></a>
 
